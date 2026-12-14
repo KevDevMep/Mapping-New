@@ -1,0 +1,16 @@
+Margin: D - R
+Minority:
+	White: Majority White
+	Minority: Purality White
+	Else: Purality (_ Group)
+	Default Dataset: 2020 VAP
+	Categories: White, Hispanic, Black, Asian, Native, Pacific
+Education:
+    College+: Bach, Master, Prof, Doc
+    Non-College:  NoHS, HS, SomeCol, Assoc
+Area:
+	Urban: >= 1000 people per sq km
+	Suburban: (200, 1000) people per sq km
+	Exurban: (50, 200] people per sq km
+	Rural: <50 people per sq km
+Turnout: Total Votes / Voting Age Population (Default CVAP)
