@@ -14,3 +14,7 @@ Area:
 	Exurban: (50, 200] people per sq km
 	Rural: <50 people per sq km
 Turnout: Total Votes / Voting Age Population (Default CVAP)
+Expected:
+	Linear Scaling from 0 to 1
+	Eq: Max(0, Min(1, 0.5 + (S / 2) * Margin))
+	Where S is the Safe Margin (I will using 10%)
