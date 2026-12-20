@@ -1,0 +1,4 @@
+Statewide:
+AL, CT, FL, IA, KS, NM, OK, TX
+Leg:
+AZ, CA, CO, GA, MD, MI, MN, NC, NV, OH, PA, UT, VA, WI
