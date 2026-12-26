@@ -1,4 +1,4 @@
 Statewide:
-AL, CT, FL, IA, KS, NM, OK, TX
+AL: Gov, FL: Gov, IA: Gov, KS: Sen, NM: Sen, OK: Gov, TX: Sen
 Leg:
-AZ, CA, CO, GA, MD, MI, MN, NC, NV, OH, PA, UT, VA, WI
+AZ, CA, CO, CT, GA, MD, MI, MN, NC, NV, OH, PA, UT, VA, WI
